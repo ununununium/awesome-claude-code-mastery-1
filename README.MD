@@ -1326,6 +1326,7 @@
 | 🔧 [maxritter/claude-codepro](https://github.com/maxritter/claude-codepro) | 1.5k+ | Professional dev environment with spec-driven workflow, TDD, LSP |
 | 🔧 [nyatinte/ccexp](https://github.com/nyatinte/ccexp) | 252 | Interactive terminal for discovering, previewing, and managing config files |
 | 🔧 [gifflet/ccmd](https://github.com/gifflet/ccmd) | 29 | Package manager for Claude Code commands |
+| 🔧 [claw-army/claude-node](https://github.com/claw-army/claude-node) | - | Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json. |
 
 ### Usage Analytics & Monitoring
 
